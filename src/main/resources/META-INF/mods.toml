@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="ahorcado"
+version="1.0.0"
+displayName="Ahorcado"
+description='''Ahorcado de Squid Craft Games 2: pizarra, máquina de escribir, equipos y puntuación.'''
+
+[[dependencies.ahorcado]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ahorcado]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ahorcado]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.4,)"
+ordering="AFTER"
+side="BOTH"
+
+# MeliCore: obligatorio en el SERVIDOR. Sin él el servidor no arranca con el Ahorcado.
+# side="SERVER": los clientes no necesitan MeliCore (es un mod solo de servidor).
+[[dependencies.ahorcado]]
+modId="melicore"
+mandatory=true
+versionRange="[1.0.0,)"
+ordering="AFTER"
+side="SERVER"

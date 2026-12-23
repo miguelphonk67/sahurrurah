@@ -1,0 +1,18 @@
+{
+ "bell": {
+  "sounds": [
+   {
+    "name": "ahorcado:bell",
+    "stream": false
+   }
+  ]
+ },
+ "maquina": {
+  "sounds": [
+   {
+    "name": "ahorcado:maquina",
+    "stream": false
+   }
+  ]
+ }
+}
